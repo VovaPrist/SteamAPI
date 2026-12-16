@@ -4,7 +4,7 @@ namespace SteamAPI;
 
 public static class HigherOrLower
 {
-    private static List<SteamGame> _games; // a pool of currently available games to draw from
+    private static List<SteamGame> _games = []; // a pool of currently available games to draw from
     private static int _totalGamesCount; // a number of total games
     private static readonly Random _random = new Random(); 
     private static int _score = 0;

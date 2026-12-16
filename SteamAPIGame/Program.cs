@@ -59,8 +59,12 @@ static class Program
                     steamId = null;
                 }
             }
+                if (games != null)
+                {
                 HigherOrLower.Initialise(games); // initialise the HILO game, feed all the games
                 HigherOrLower.Start(); // start the higher or lower games
+                }
+                else System.Console.WriteLine("games are null");
 
                 Console.WriteLine("wanna restart? Y/N");
 
