@@ -9,7 +9,7 @@ static class SteamApiClient
     private static readonly HttpClient _httpClient = new(); 
     private static readonly JsonSerializerOptions _jsonOptions = new() // json options for translation between steam json naming and my own
     {
-        PropertyNamingPolicy = JsonNamingPolicy.SnakeCaseLower // translates variables to lower_case
+        PropertyNamingPolicy = JsonNamingPolicy.SnakeCaseLower // when used translates json properties of the used class from AnyCase to snake_case_lower unless its of course ovveriden
     };
 
     public static void LoadApiKey() // Loads api key from a api_key.txt file
